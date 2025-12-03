@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunnies Face Cosmetics</title>
+    <!--link to css file-->
+    <link rel="stylesheet" href="front-page-styles.css">
+        
+</head>
+<body>
+    <header>
+        <strong><h1>SUNNIES FACE</h1></strong>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Collections</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2>Redefine Your Beauty</h2>
+            <em><p>Discover our premium, lovely-glamorous cosmetics crafted to elevate your every day glow.</p></em>
+            <a class="btn-primary" id="shopNowBtn">Shop Now</a>
+            <a class="btn-secondary" id="exploreMoreBtn">Explore More</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+        <h3>Best Sellers</h3>
+        <div class="products">
+            <div class="product">
+                <img src="silky matte lipstick.png" target="images">
+                <div class="product-info">
+                    <h4>Silk Matte Lipstick</h4>
+                    <p>Rich color. Smooth feel.</p>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="dream serum.webp" target="images">
+                <div class="product-info">
+                    <h4>Dream Serum</h4>
+                    <p>Radiance in every drop.</p>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="brightening concealer.webp" target="images">
+                <div class="product-info">
+                    <h4>Brightening Concealer</h4>
+                    <p>Flawless and natural finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 SUNNIES FACE Cosmetics — All Rights Reserved.
+    </footer>
+
+    <!-- JavaScript for Button Action -->
+    <script>
+        document.getElementById("exploreMoreBtn").addEventListener("click", function() {
+            window.scrollTo({ top: document.querySelector('.section').offsetTop, behavior: "smooth" });
+        });
+    </script>
+    <script>
+        document.getElementById("shopNowBtn").addEventListener("click",function () {
+            window.location.href = "main.html";  });
+    </script>
+
+</body>
+</html>
